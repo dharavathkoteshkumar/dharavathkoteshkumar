@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Kotesh Kumar 👋
 
-<!--
-**dharavathkoteshkumar/dharavathkoteshkumar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**DevOps Engineer** based in **Berlin, Germany** 🇩🇪
 
-Here are some ideas to get you started:
+- 💼 2 years as Associate DevOps Engineer at TestYantra Software Solutions, Hyderabad
+- 🎓 Master's student at SRH (finishing April 2027)
+- 🔧 Background in Mechanical Engineering
+- 🗣️ Languages: English, German (B2), Telugu
+- 🔍 Looking for a **DevOps / Cloud Engineer** role in Germany
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Skills
+
+**Cloud:** Microsoft Azure, Azure CLI
+**Infrastructure as Code:** Terraform
+**Containers:** Docker, Kubernetes
+**CI/CD:** GitHub Actions, Maven, SonarQube
+**Version Control:** Git, GitHub
+**Monitoring:** Prometheus, Grafana
+**Web Server:** Nginx
+**OS & Scripting:** Linux, Shell scripting (Bash)
+
+---
+
+## 📫 Contact
+
+- LinkedIn: [your-linkedin](https://www.linkedin.com/in/YOUR-LINKEDIN)
+- Email: your.email@example.com
